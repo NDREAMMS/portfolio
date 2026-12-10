@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CV — Nael Makanda</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0E181F;--surface:#15232C;--fg:#E6EEF2;--muted:#9AAEB9;--line:#264050;--accent:#4FC3CF;
+    --font-display:"Space Grotesk",system-ui,sans-serif;--font-body:"Inter",system-ui,sans-serif;--font-mono:"JetBrains Mono",ui-monospace,monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-padding-top:env(safe-area-inset-top,0)}
+  body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:13px;line-height:1.5;padding:16px;-webkit-font-smoothing:antialiased}
+  @page{size:A4;margin:14mm}
+  @media print{
+    body{background:#0E181F;color:#E6EEF2;padding:0}
+    .no-print{display:none !important}
+    a{color:inherit;text-decoration:none}
+  }
+  .wrap{max-width:900px;margin:0 auto;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:40px;box-shadow:0 10px 30px -10px rgba(0,0,0,0.5)}
+  header{display:flex;flex-wrap:wrap;gap:20px;align-items:flex-start;margin-bottom:24px;border-bottom:1px solid var(--line);padding-bottom:20px}
+  .meta{flex:1}
+  .kicker{font-family:var(--font-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+  h1{font-family:var(--font-display);font-size:2rem;font-weight:700;letter-spacing:-.02em;margin:0 0 4px}
+  .subtitle{font-size:13px;color:var(--muted);margin:0 0 10px}
+  .facts{display:flex;flex-wrap:wrap;gap:12px 20px;font-family:var(--font-mono);font-size:11px;color:var(--muted)}
+  .facts b{color:var(--fg)}
+  section{margin-bottom:24px}
+  section:last-of-type{margin-bottom:0}
+  h2{font-family:var(--font-display);font-size:1.15rem;font-weight:600;margin-bottom:10px;padding-bottom:6px;border-bottom:1px solid var(--line);color:var(--accent)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .project{border:1px solid var(--line);border-radius:8px;padding:14px;margin-bottom:12px;background:var(--bg)}
+  .project h3{font-family:var(--font-display);font-size:1rem;margin-bottom:4px}
+  .project .meta{font-family:var(--font-mono);font-size:10.5px;color:var(--muted);margin-bottom:6px}
+  .project p{font-size:12px;color:var(--muted);margin:0 0 8px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px}
+  .tags span{font-family:var(--font-mono);font-size:9.5px;background:var(--line);color:var(--fg);padding:2px 6px;border-radius:4px}
+  .exp-item{display:grid;grid-template-columns:140px 1fr;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+  .exp-item:last-child{border-bottom:none}
+  .exp-item .when{font-family:var(--font-mono);font-size:11px;color:var(--muted)}
+  .exp-item h3{font-size:12px;margin-bottom:3px}
+  .exp-item p{font-size:11.5px;color:var(--muted);margin:0}
+  ul{margin:0;padding-left:16px;color:var(--muted);font-size:12px}
+  li{margin-bottom:4px}
+  .contact{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;font-family:var(--font-mono);font-size:11px;color:var(--muted)}
+  .contact a{color:var(--accent);text-decoration:underline}
+  .back{display:inline-block;margin-top:8px;font-family:var(--font-mono);font-size:11px;color:var(--accent);text-decoration:underline}
+  .back:hover{color:#fff}
+  .no-print{position:fixed;top:12px;right:12px;z-index:100;background:var(--accent);color:var(--accent-ink);border:none;border-radius:6px;padding:8px 14px;font-family:var(--font-mono);font-size:12px;font-weight:600;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,0.3)}
+  .no-print:hover{opacity:0.9}
+</style>
+</head>
+<body>
+
+<button class="no-print no-print" onclick="window.print()">Imprimer / Enregistrer PDF</button>
+<a href="index.html" class="back no-print">← Retour au portfolio</a>
+
+<div class="wrap">
+  <header>
+    <div class="meta">
+      <p class="kicker">Curriculum vitæ</p>
+      <h1>Nael Makanda</h1>
+      <p class="subtitle">Élève ingénieur — IA &amp; Big Data · Disponible pour un PFE de 4 à 6 mois (à partir du 5 janvier 2027)</p>
+      <div class="facts">
+        <div><b>Lieu :</b> Casablanca, Maroc</div>
+        <div><b>Téléphone :</b> +212 631 149 692</div>
+        <div><b>E-mail :</b> nmoussavou2@gmail.com</div>
+        <div><b>GitHub :</b> github.com/NDREAMMS</div>
+        <div><b>LinkedIn :</b> linkedin.com/in/nael-moussavou-makanda-963479262</div>
+        <div><b>Langues :</b> Français natif · Anglais B2</div>
+      </div>
+    </div>
+  </header>
+
+  <section id="formation">
+    <h2>Formation</h2>
+    <div class="exp-item">
+      <div class="when">2024 – Présent</div>
+      <div>
+        <h3>Cycle ingénieur généraliste, option IA &amp; Big Data</h3>
+        <p>EIGSI Casablanca — Casablanca, Maroc</p>
+      </div>
+    </div>
+    <div class="exp-item">
+      <div class="when">2022 – 2024</div>
+      <div>
+        <h3>Classe préparatoire intégrée</h3>
+        <p>EIGSI Casablanca — Casablanca, Maroc</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Expérience professionnelle</h2>
+    <div class="exp-item">
+      <div class="when">Juin – Sept. 2026</div>
+      <div>
+        <h3>Stagiaire ingénieur, architecture distribuée</h3>
+        <p>AL BAARA CONSULTING — Casablanca, Maroc</p>
+        <p>Conception d'un cluster PostgreSQL actif/passif pour PME (réplication synchrone, élection, quorum, fencing contre le split-brain). Banc d'essai d'injection de pannes couvrant 100 % d'une matrice de 6 scénarios de recette. Travail en équipe de trois stagiaires sur dépôt Git commun avec intégration hebdomadaire.</p>
+      </div>
+    </div>
+    <div class="exp-item">
+      <div class="when">Juin – Juil. 2024</div>
+      <div>
+        <h3>Data analyst stagiaire</h3>
+        <p>AFRICA VERIFY</p>
+        <p>Collecte, traitement et mise à jour de bases de données, contrôle qualité et optimisation de fichiers Excel.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projets">
+    <h2>Projets sélectionnés</h2>
+    <div class="grid">
+      <div class="project">
+        <h3>Agentic RAG et agent d'analyse de données</h3>
+        <div class="meta">Sept. – Oct. 2026 · IA &amp; LLM</div>
+        <p>Agent qui choisit et exécute des méthodes statistiques sur des jeux de données. Réponses citées, rapports PDF, exécution en lecture seule sandboxée. Adaptateurs Gemini, OpenAI, mode hors-ligne. PostgreSQL + pgvector, Streamlit.</p>
+        <div class="tags"><span>Python</span><span>LangGraph</span><span>RAG</span><span>pgvector</span><span>Streamlit</span></div>
+      </div>
+      <div class="project">
+        <h3>Chaîne de préparation de données FR ↔ Lingala</h3>
+        <div class="meta">Oct. – Nov. 2026 · Data · NLP</div>
+        <p>Transforme des sources hétérogènes (texte, audio) en manifests JSONL traçables. Chaîne texte de 11 étapes et chaîne audio de 12 étapes pour le lingala, wolof et bambara. Quarantaine, vérification des licences, seuils YAML.</p>
+        <div class="tags"><span>Python</span><span>JSONL</span><span>YAML</span><span>pytest</span></div>
+      </div>
+      <div class="project">
+        <h3>Boucle de feedback MLOps — classifieur d'images</h3>
+        <div class="meta">TP MLOps · IA · MLOps</div>
+        <p>Classifieur ResNet18 (CIFAR-10) servi par Gradio. Corrections utilisateur versionnées dans ClearML, déclencheur de réentraînement en trois étapes, promotion conditionnelle du modèle en production.</p>
+        <div class="tags"><span>Python</span><span>PyTorch</span><span>Gradio</span><span>ClearML</span></div>
+      </div>
+      <div class="project">
+        <h3>Pipeline de données temps réel</h3>
+        <div class="meta">Févr. – Avr. 2026 · Data · Streaming</div>
+        <p>Simulateur de capteurs industriels sur broker MQTT, pont vers Kafka, traitement Spark. Environnement conteneurisé Docker Compose avec application web associée.</p>
+        <div class="tags"><span>Python</span><span>MQTT</span><span>Kafka</span><span>Spark</span><span>Docker</span></div>
+      </div>
+      <div class="project">
+        <h3>Hospital Stang — génération de plannings</h3>
+        <div class="meta">Févr. – Mai 2026 · Full stack</div>
+        <p>Back end Django avec API REST et authentification par jeton, front end React/TypeScript. Moteur glouton puis recuit simulé, contraintes dures et souples.</p>
+        <div class="tags"><span>Django REST</span><span>React</span><span>TypeScript</span><span>Axios</span></div>
+      </div>
+      <div class="project">
+        <h3>Data Lake ImmoVision 360</h3>
+        <div class="meta">Janv. – Mars 2026 · Data</div>
+        <p>Pipeline ETL automatisé pour données tabulaires, images et textes, chargées dans un entrepôt PostgreSQL. Audit qualité : 100 % de complétion sur les textes, 2 625 annonces chargées.</p>
+        <div class="tags"><span>Python</span><span>pandas</span><span>SQL</span><span>PostgreSQL</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="competences">
+    <h2>Compétences</h2>
+    <ul>
+      <li><b>IA générative et LLM :</b> RAG (retrieval hybride, reranking, embeddings), agents LangGraph, pgvector, API Gemini et OpenAI, Hugging Face, évaluation et garde-fous.</li>
+      <li><b>Data et Python :</b> Python, pandas, SQL, PostgreSQL, ETL, qualité des données, dédoublo­n­nage, Kafka, Spark, MQTT.</li>
+      <li><b>Développement :</b> React, TypeScript, Node.js, Django REST, API REST, Streamlit, maquettes Figma.</li>
+      <li><b>Qualité et outils :</b> Git, GitHub Actions, Docker, Linux, ClearML, tests unitaires et d'intégration, documentation technique.</li>
+    </ul>
+  </section>
+</div>
+
+</body>
+</html>
